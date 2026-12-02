@@ -54,7 +54,7 @@ happens in [wazootech/workspace](https://github.com/wazootech/workspace), whose
 TypeScript is the core language, and our packages publish to
 [JSR](https://jsr.io). Each repository says how to build and test it.
 Workspace skills use plain names, such as
-[`balls`](https://github.com/wazootech/workspace/blob/main/.agents/skills/balls/SKILL.md).
+[`board`](https://github.com/wazootech/workspace/blob/main/.agents/skills/board/SKILL.md).
 
 ## How we work
 
