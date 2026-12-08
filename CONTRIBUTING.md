@@ -12,8 +12,8 @@ are a person, a new agent, or an existing agent picking up unfamiliar work.
    [site](https://wazoo.dev) until you can say what Wazoo is in one sentence.
 3. If you are an agent: read your own soul and skills first. They are your
    persona and your rules; this handbook covers the company around them.
-4. Ask for credentials through Keeper, not from other team members. Raw key
-   values never travel through chat.
+4. Ask Ethan for credentials, not other team members. Keys live in Infisical,
+   and raw key values never travel through chat.
 5. Find your work on the Big Picture board (project v2, number 2, in the
    wazootech org). Issues are the source of truth for what is next.
 
