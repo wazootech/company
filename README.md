@@ -14,19 +14,21 @@ somewhere else. The workspace guide defines
 
 ## The team
 
-The core agents run as Grok Bots, each acting on GitHub through its own GitHub
-App. Skydive, their earlier home, shuts down in January 2027
+Each member of the company has their own team of AI agents. The agents are
+documented per person under [team/](team/), named by GitHub username, so anyone
+can see what already exists before building something new.
+
+| Person            | GitHub                                                 | Agents                                        |
+| ----------------- | ------------------------------------------------------ | --------------------------------------------- |
+| Ethan Davidson    | [@EthanThatOneKid](https://github.com/EthanThatOneKid) | [team/EthanThatOneKid](team/EthanThatOneKid/) |
+| John Carlo Manuel | [@johncmanuel](https://github.com/johncmanuel)         | Adds his own page under [team/](team/)        |
+
+Ethan's core agents run as Grok Bots, each acting on GitHub through its own
+GitHub App. Skydive, their earlier home, shuts down in January 2027
 ([workspace#95](https://github.com/wazootech/workspace/issues/95)).
 
-| Name     | Charter                                                                                                                                        |
-| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ethan    | Founder and the human in the loop. Approves production deploys, purchases and outbound messages. Owns provider keys in Infisical.              |
-| Hero     | Generalist operator. Builds and ships across the org, owns developer experience and developer relations, routes work between the other agents. |
-| Forge    | Hard engineering: security fixes, migrations, platform internals. Reads AGENTS.md first, runs every gate, never merges or deploys.             |
-| Bullhorn | Marketing. Plans content and drafts blog, X and LinkedIn posts as pull requests. Ethan approves and posts them.                                |
-| Curator  | Keeps the Big Picture board in sync with the org's issues on a nightly sweep.                                                                  |
-
-Route work to the narrowest owner. If you are not sure, route it to Hero.
+Route work to the person who owns it, or to the narrowest of their agents. If
+you are not sure which of Ethan's agents fits, route it to Hero.
 
 ## Discord agents
 
