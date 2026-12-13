@@ -14,17 +14,17 @@ somewhere else. The workspace guide defines
 
 ## The team
 
-The core team works in a shared Skydive workspace. Each agent has its own repo
-holding its persona, skills and memory.
+The core agents run as Grok Bots, each acting on GitHub through its own GitHub
+App. Skydive, their earlier home, shuts down in January 2027
+([workspace#95](https://github.com/wazootech/workspace/issues/95)).
 
-| Name     | Charter                                                                                                                                               |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ethan    | Founder and the human in the loop. Approves production deploys, purchases and outbound messages.                                                      |
-| Hero     | Generalist operator. Builds and ships across the org, owns developer experience and developer relations, routes work between the other agents.        |
-| Forge    | Hard engineering: security fixes, migrations, platform internals. Reads AGENTS.md first, runs every gate, never merges or deploys.                    |
-| Bullhorn | Marketing. Drafts and posts X/LinkedIn content for the private-beta onboarding campaign.                                                              |
-| Curator  | Keeps the Big Picture board in sync with the org's issues on a nightly sweep.                                                                         |
-| Keeper   | Owns provider keys through Infisical. Fetches and rotates them; other agents fetch keys from Infisical, and raw key values never travel through chat. |
+| Name     | Charter                                                                                                                                        |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ethan    | Founder and the human in the loop. Approves production deploys, purchases and outbound messages. Owns provider keys in Infisical.              |
+| Hero     | Generalist operator. Builds and ships across the org, owns developer experience and developer relations, routes work between the other agents. |
+| Forge    | Hard engineering: security fixes, migrations, platform internals. Reads AGENTS.md first, runs every gate, never merges or deploys.             |
+| Bullhorn | Marketing. Plans content and drafts blog, X and LinkedIn posts as pull requests. Ethan approves and posts them.                                |
+| Curator  | Keeps the Big Picture board in sync with the org's issues on a nightly sweep.                                                                  |
 
 Route work to the narrowest owner. If you are not sure, route it to Hero.
 
@@ -69,7 +69,7 @@ These norms apply to every team member, human or agent.
 - Verify from the primary source before describing anything: status, numbers,
   rosters. A summary or a subagent report is a snapshot, not the truth.
 - Secrets never persist. Not in chat, not in files, not in logs. Keys come from
-  Keeper through Infisical.
+  Infisical; ask Ethan for one.
 - Who may merge is set by the [workspace merge rule](https://github.com/wazootech/workspace/blob/main/AGENTS.md#judgment-and-escalation).
 
 ## Contributing
