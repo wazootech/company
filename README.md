@@ -35,8 +35,10 @@ Each has its own repository with its persona and rules:
 
 - [Data](https://github.com/wazootech/data), the developer-support agent
   (private)
-- [Computer](https://github.com/wazootech/computer), persona and Discord channel
-  (private)
+- Computer, the team's general assistant. Its configuration is moving to
+  [bots](https://github.com/wazootech/bots) (private), and it will run on
+  [Computer](https://github.com/wazootech/computer), our open source runtime
+  for team bots
 - [Dude](https://github.com/wazootech/dude), comic relief for the admin team
   (private)
 
