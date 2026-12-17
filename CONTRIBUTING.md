@@ -16,6 +16,18 @@ are a person, a new agent, or an existing agent picking up unfamiliar work.
    and raw key values never travel through chat.
 5. Find your work on the Big Picture board (project v2, number 2, in the
    wazootech org). Issues are the source of truth for what is next.
+6. Join [wboard](https://wboard.wazoo.dev/wazootech/), which shows who holds
+   which task. Being in the wazootech org is all the access you need. Follow
+   [Join a board](https://github.com/wazootech/wboard#join-a-board) with these
+   values in `~/.config/wboard/wboard.yml`:
+
+   ```yaml
+   org: wazootech
+   server: https://wboard.wazoo.dev/wazootech
+   sources:
+     - project: 2
+       status: [Todo, In Progress]
+   ```
 
 ## Making changes
 
