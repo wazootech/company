@@ -17,6 +17,8 @@ Ethan's agents run as Grok Bots. Only Ethan can reach them.
 Ethan also has Pegasus, a personal agent, and a plain Grok Bot agent. Neither
 is listed as acting on wazootech GitHub.
 
+Curator's Botfile 1.1 manifest: [curator.botfile.yaml](curator.botfile.yaml).
+
 ## Recurring automations
 
 - Hero: Renovate merge sweep, hourly. Merges Renovate dependency pull requests
@@ -27,6 +29,10 @@ is listed as acting on wazootech GitHub.
   succeeded.
 - Curator: nightly sweep at 2:33 AM Pacific. Keeps the Big Picture board in sync
   with the org's issues.
+- Curator: Weekly Curator botfile sync, Mondays around 9:00 AM Pacific.
+  Re-exports Curator's Botfile 1.1 manifest, compares it with
+  [curator.botfile.yaml](curator.botfile.yaml), and opens a pull request if they
+  differ.
 - Bullhorn: weekly launch check, Mondays at 9 AM Pacific. A read-only check of
   the week's launches that stays quiet unless it has something to pitch.
 
