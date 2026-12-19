@@ -14,6 +14,8 @@ Ethan's agents run as Grok Bots. Only Ethan can reach them.
 | Bullhorn | Marketing. Plans content and drafts blog, X and LinkedIn posts as pull requests. Ethan approves and posts them.                                | `bullhorn-at-wazoo[bot]` |
 | Curator  | Keeps the Big Picture board in sync with the org's issues on a nightly sweep.                                                                  | `curator-at-wazoo[bot]`  |
 
+Bullhorn's Botfile 1.1 manifest: [bullhorn.botfile.yaml](bullhorn.botfile.yaml).
+
 Ethan also has Pegasus, a personal agent, and a plain Grok Bot agent. Neither
 is listed as acting on wazootech GitHub.
 
@@ -29,6 +31,10 @@ is listed as acting on wazootech GitHub.
   with the org's issues.
 - Bullhorn: weekly launch check, Mondays at 9 AM Pacific. A read-only check of
   the week's launches that stays quiet unless it has something to pitch.
+- Bullhorn: Weekly Bullhorn botfile sync, Mondays around 9:00 AM Pacific.
+  Re-exports Bullhorn's Botfile 1.1 manifest, compares it with
+  [bullhorn.botfile.yaml](bullhorn.botfile.yaml), and opens a pull request if
+  they differ.
 
 ## Routing
 
