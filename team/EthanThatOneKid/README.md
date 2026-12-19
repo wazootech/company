@@ -1,0 +1,36 @@
+# Ethan Davidson (@EthanThatOneKid)
+
+Founder and the human in the loop. Approves production deploys, purchases and
+outbound messages. Owns provider keys in Infisical.
+
+Ethan's agents run as Grok Bots. Only Ethan can reach them.
+
+## Agents
+
+| Agent    | Charter                                                                                                                                        | GitHub identity          |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| Hero     | Generalist operator. Builds and ships across the org, owns developer experience and developer relations, routes work between the other agents. | `hero-at-wazoo[bot]`     |
+| Forge    | Hard engineering: security fixes, migrations, platform internals. Reads AGENTS.md first, runs every gate, never merges or deploys.             | `forge-at-wazoo[bot]`    |
+| Bullhorn | Marketing. Plans content and drafts blog, X and LinkedIn posts as pull requests. Ethan approves and posts them.                                | `bullhorn-at-wazoo[bot]` |
+| Curator  | Keeps the Big Picture board in sync with the org's issues on a nightly sweep.                                                                  | `curator-at-wazoo[bot]`  |
+
+Ethan also has Pegasus, a personal agent, and a plain Grok Bot agent. Neither
+is listed as acting on wazootech GitHub.
+
+## Recurring automations
+
+- Hero: Renovate merge sweep, hourly. Merges Renovate dependency pull requests
+  across wazootech.
+- Hero: Map upkeep radar watch, daily around 2:07 PM Pacific. Checks that the
+  weekly Map upkeep workflow for
+  [wazootech/wazootech](https://github.com/wazootech/wazootech) ran and
+  succeeded.
+- Curator: nightly sweep at 2:33 AM Pacific. Keeps the Big Picture board in sync
+  with the org's issues.
+- Bullhorn: weekly launch check, Mondays at 9 AM Pacific. A read-only check of
+  the week's launches that stays quiet unless it has something to pitch.
+
+## Routing
+
+Route work to the narrowest of Ethan's agents. If you are not sure, route it to
+Hero.
