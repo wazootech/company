@@ -17,6 +17,8 @@ Ethan's agents run as Grok Bots. Only Ethan can reach them.
 Ethan also has Pegasus, a personal agent, and a plain Grok Bot agent. Neither
 is listed as acting on wazootech GitHub.
 
+Forge's Botfile 1.1 manifest: [forge.botfile.yaml](forge.botfile.yaml).
+
 ## Recurring automations
 
 - Hero: Renovate merge sweep, hourly. Merges Renovate dependency pull requests
