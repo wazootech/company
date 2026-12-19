@@ -14,12 +14,14 @@ Ethan's agents run as Grok Bots. Only Ethan can reach them.
 | Bullhorn | Marketing. Plans content and drafts blog, X and LinkedIn posts as pull requests. Ethan approves and posts them.                                | `bullhorn-at-wazoo[bot]` |
 | Curator  | Keeps the Big Picture board in sync with the org's issues on a nightly sweep.                                                                  | `curator-at-wazoo[bot]`  |
 
-Bullhorn's Botfile 1.1 manifest: [bullhorn.botfile.yaml](bullhorn.botfile.yaml).
-
 Ethan also has Pegasus, a personal agent, and a plain Grok Bot agent. Neither
 is listed as acting on wazootech GitHub.
 
-Curator's Botfile 1.1 manifest: [curator.botfile.yaml](curator.botfile.yaml).
+Botfile 1.1 manifests:
+
+- Forge: [forge.botfile.yaml](forge.botfile.yaml)
+- Bullhorn: [bullhorn.botfile.yaml](bullhorn.botfile.yaml)
+- Curator: [curator.botfile.yaml](curator.botfile.yaml)
 
 ## Recurring automations
 
@@ -29,6 +31,10 @@ Curator's Botfile 1.1 manifest: [curator.botfile.yaml](curator.botfile.yaml).
   weekly Map upkeep workflow for
   [wazootech/wazootech](https://github.com/wazootech/wazootech) ran and
   succeeded.
+- Forge: Weekly Botfile sync, Mondays around 9:00 AM Pacific. Re-exports
+  Forge's Botfile 1.1 manifest, compares it with
+  [forge.botfile.yaml](forge.botfile.yaml), and opens a pull request if they
+  differ. Stays quiet when nothing changed.
 - Curator: nightly sweep at 2:33 AM Pacific. Keeps the Big Picture board in sync
   with the org's issues.
 - Curator: Weekly Curator botfile sync, Mondays around 9:00 AM Pacific.
