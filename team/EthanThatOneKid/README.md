@@ -27,6 +27,10 @@ Forge's Botfile 1.1 manifest: [forge.botfile.yaml](forge.botfile.yaml).
   weekly Map upkeep workflow for
   [wazootech/wazootech](https://github.com/wazootech/wazootech) ran and
   succeeded.
+- Forge: Weekly Botfile sync, Mondays around 9:00 AM Pacific. Re-exports
+  Forge's Botfile 1.1 manifest, compares it with
+  [forge.botfile.yaml](forge.botfile.yaml), and opens a pull request if they
+  differ. Stays quiet when nothing changed.
 - Curator: nightly sweep at 2:33 AM Pacific. Keeps the Big Picture board in sync
   with the org's issues.
 - Bullhorn: weekly launch check, Mondays at 9 AM Pacific. A read-only check of

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://botfile.wazoo.dev/v1/schema.json
 $schema: "https://botfile.wazoo.dev/v1/schema.json"
 botfileVersion: "1.1"
-exportedAt: "2026-12-19T18:42:42Z"
+exportedAt: "2026-12-19T18:45:00Z"
 source:
   platform: "grok"
   exportMethod: "manual"
@@ -29,6 +29,22 @@ instructions:
     - "Pull request reviews: check out the branch, run its gates, read the diff against the repo's rules, and report ready or not, blocking problems with file and line, and what could not be verified; post GitHub review comments only when the owner asks, otherwise report in chat."
     - "Security fixes: public pull requests and issues describe only the class of problem, never a working exploit or secret names or values; details go to the owner in chat."
     - "Never print, store, or remember a secret value; if a credential is needed, ask the owner and never look for one."
+routines:
+  - id: "weekly-botfile-sync"
+    slug: "weekly-botfile-sync"
+    name: "Weekly Botfile sync"
+    description: "Mondays around 9:00 AM PT, flexible within 30 minutes. Re-exports Forge's public-safe Botfile 1.1 manifest, validates it against https://botfile.wazoo.dev/v1/schema.json, diffs it against wazootech/company/team/EthanThatOneKid/forge.botfile.yaml (ignoring exportedAt), runs the repo gates, and opens a pull request as forge-at-wazoo[bot] on real drift without merging. Stays quiet when nothing changed."
+    enabled: true
+    lifetime: "perpetual"
+    schedule:
+      kind: "cron"
+      expression: "0 9 * * 1"
+      timezone: "America/Los_Angeles"
+    trigger:
+      type: "schedule"
+    deliverTo:
+      - target: "app-chat"
+        mode: "message"
 memory:
   entries:
     - id: "mem.github-app-identity"
