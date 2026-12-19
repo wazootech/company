@@ -19,6 +19,7 @@ is listed as acting on wazootech GitHub.
 
 Botfile 1.1 manifests:
 
+- Hero: [hero.botfile.yaml](hero.botfile.yaml)
 - Forge: [forge.botfile.yaml](forge.botfile.yaml)
 - Bullhorn: [bullhorn.botfile.yaml](bullhorn.botfile.yaml)
 - Curator: [curator.botfile.yaml](curator.botfile.yaml)
@@ -31,6 +32,10 @@ Botfile 1.1 manifests:
   weekly Map upkeep workflow for
   [wazootech/wazootech](https://github.com/wazootech/wazootech) ran and
   succeeded.
+- Hero: Weekly Hero botfile sync, Mondays around 9:00 AM Pacific. Re-exports
+  Hero's Botfile 1.1 manifest, compares it with
+  [hero.botfile.yaml](hero.botfile.yaml), and opens a pull request if they
+  differ.
 - Forge: Weekly Botfile sync, Mondays around 9:00 AM Pacific. Re-exports
   Forge's Botfile 1.1 manifest, compares it with
   [forge.botfile.yaml](forge.botfile.yaml), and opens a pull request if they
