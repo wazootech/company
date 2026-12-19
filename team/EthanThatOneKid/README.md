@@ -17,7 +17,12 @@ Ethan's agents run as Grok Bots. Only Ethan can reach them.
 Ethan also has Pegasus, a personal agent, and a plain Grok Bot agent. Neither
 is listed as acting on wazootech GitHub.
 
-Hero's Botfile 1.1 manifest: [hero.botfile.yaml](hero.botfile.yaml).
+Botfile 1.1 manifests:
+
+- Hero: [hero.botfile.yaml](hero.botfile.yaml)
+- Forge: [forge.botfile.yaml](forge.botfile.yaml)
+- Bullhorn: [bullhorn.botfile.yaml](bullhorn.botfile.yaml)
+- Curator: [curator.botfile.yaml](curator.botfile.yaml)
 
 ## Recurring automations
 
@@ -31,10 +36,22 @@ Hero's Botfile 1.1 manifest: [hero.botfile.yaml](hero.botfile.yaml).
   Hero's Botfile 1.1 manifest, compares it with
   [hero.botfile.yaml](hero.botfile.yaml), and opens a pull request if they
   differ.
+- Forge: Weekly Botfile sync, Mondays around 9:00 AM Pacific. Re-exports
+  Forge's Botfile 1.1 manifest, compares it with
+  [forge.botfile.yaml](forge.botfile.yaml), and opens a pull request if they
+  differ. Stays quiet when nothing changed.
 - Curator: nightly sweep at 2:33 AM Pacific. Keeps the Big Picture board in sync
   with the org's issues.
+- Curator: Weekly Curator botfile sync, Mondays around 9:00 AM Pacific.
+  Re-exports Curator's Botfile 1.1 manifest, compares it with
+  [curator.botfile.yaml](curator.botfile.yaml), and opens a pull request if they
+  differ.
 - Bullhorn: weekly launch check, Mondays at 9 AM Pacific. A read-only check of
   the week's launches that stays quiet unless it has something to pitch.
+- Bullhorn: Weekly Bullhorn botfile sync, Mondays around 9:00 AM Pacific.
+  Re-exports Bullhorn's Botfile 1.1 manifest, compares it with
+  [bullhorn.botfile.yaml](bullhorn.botfile.yaml), and opens a pull request if
+  they differ.
 
 ## Routing
 
