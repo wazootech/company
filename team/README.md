@@ -9,6 +9,10 @@ something new.
 
 Each member adds their own page.
 
+A member's folder may also keep a
+[Botfile 1.1](https://github.com/wazootech/botfile) manifest for each agent,
+named `<agent>.botfile.yaml`, linked from that member's page.
+
 ## What the bots repository is
 
 The private [bots](https://github.com/wazootech/bots) repository is separate. It
