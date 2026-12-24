@@ -6,6 +6,7 @@ for their GitHub username, so others can see what already exists before building
 something new.
 
 - [Ethan Davidson (@EthanThatOneKid)](EthanThatOneKid/README.md)
+- [John Carlo Manuel (@johncmanuel)](johncmanuel/README.md)
 
 Each member adds their own page.
 

@@ -21,7 +21,7 @@ can see what already exists before building something new.
 | Person            | GitHub                                                 | Agents                                                 |
 | ----------------- | ------------------------------------------------------ | ------------------------------------------------------ |
 | Ethan Davidson    | [@EthanThatOneKid](https://github.com/EthanThatOneKid) | [team/EthanThatOneKid](team/EthanThatOneKid/README.md) |
-| John Carlo Manuel | [@johncmanuel](https://github.com/johncmanuel)         | Adds his own page under [team/](team/README.md)        |
+| John Carlo Manuel | [@johncmanuel](https://github.com/johncmanuel)         | [team/johncmanuel](team/johncmanuel/README.md)         |
 
 Ethan's core agents run as Grok Bots, each acting on GitHub through its own
 GitHub App. Skydive, their earlier home, shuts down in January 2027
