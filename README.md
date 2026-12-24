@@ -10,7 +10,13 @@ It contains no product code and no product docs. Product information lives in
 platform) and [docs.wazoo.dev](https://docs.wazoo.dev). This repo changes
 rarely. If a page here needs frequent edits, its content probably belongs
 somewhere else. The workspace guide defines
-[which repository owns what](https://github.com/wazootech/workspace/blob/main/AGENTS.md#repository-lanes).
+[which repository owns what](https://github.com/wazootech/workspace/blob/main/AGENTS.md#where-content-goes).
+
+## The company
+
+[Wazoo Technologies](wiki/Wazoo_Technologies.md) has the company facts, and
+[Brand](wiki/Brand.md) the art direction. These pages are a wiki in `wiki/`, so
+our other wikis can load them.
 
 ## The team
 
@@ -57,8 +63,7 @@ happens in [wazootech/workspace](https://github.com/wazootech/workspace), whose
 
 TypeScript is the core language, and our packages publish to
 [npm](https://www.npmjs.com) as `@wazootech/*`. Each repository says how to build and test it.
-Workspace skills use plain names, such as
-[`board`](https://github.com/wazootech/workspace/blob/main/.agents/skills/board/SKILL.md).
+The skills we build with are in [wstack](https://github.com/wazootech/wstack).
 
 ## How we work
 
@@ -74,7 +79,7 @@ These norms apply to every team member, human or agent.
   rosters. A summary or a subagent report is a snapshot, not the truth.
 - Secrets never persist. Not in chat, not in files, not in logs. Keys come from
   Infisical; ask Ethan for one.
-- Who may merge is set by the [workspace merge rule](https://github.com/wazootech/workspace/blob/main/AGENTS.md#judgment-and-escalation).
+- Who may merge is set by the [workspace merge rule](https://github.com/wazootech/workspace/blob/main/AGENTS.md#merging-and-escalation).
 
 ## Contributing
 

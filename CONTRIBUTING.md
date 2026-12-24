@@ -14,18 +14,19 @@ are a person, a new agent, or an existing agent picking up unfamiliar work.
    persona and your rules; this handbook covers the company around them.
 4. Ask Ethan for credentials, not other team members. Keys live in Infisical,
    and raw key values never travel through chat.
-5. Find your work on the Big Picture board (project v2, number 2, in the
-   wazootech org). Issues are the source of truth for what is next.
+5. Find your work in the [open projects](https://github.com/orgs/wazootech/projects)
+   of the wazootech org. Issues are the source of truth for what is next.
 6. Join [wboard](https://wboard.wazoo.dev/wazootech/), which shows who holds
    which task. Being in the wazootech org is all the access you need. Follow
    [Join a board](https://github.com/wazootech/wboard#join-a-board) with these
-   values in `~/.config/wboard/wboard.yml`:
+   values in `~/.config/wboard/wboard.yml`, where `project` is the number of the
+   project you work from:
 
    ```yaml
    org: wazootech
    server: https://wboard.wazoo.dev/wazootech
    sources:
-     - project: 2
+     - project: <number>
        status: [Todo, In Progress]
    ```
 
@@ -41,7 +42,7 @@ are a person, a new agent, or an existing agent picking up unfamiliar work.
 - Never commit secrets, tokens, or anything secret-shaped. If a credential
   appears in a diff, rotate it first, then clean history.
 - Open the PR and run the gates. Who may merge is set by the
-  [workspace merge rule](https://github.com/wazootech/workspace/blob/main/AGENTS.md#judgment-and-escalation).
+  [workspace merge rule](https://github.com/wazootech/workspace/blob/main/AGENTS.md#merging-and-escalation).
 - If CI is still running when you check, wait for it. All green means zero
   pending, not zero failing.
 
@@ -50,14 +51,14 @@ are a person, a new agent, or an existing agent picking up unfamiliar work.
 - Product documentation: [docs.wazoo.dev](https://docs.wazoo.dev)
 - The map of the platform:
   [wazootech/wazootech](https://github.com/wazootech/wazootech)
-- Work tracking: the Big Picture board and the repos' own issues
+- Work tracking: the org's projects and the repos' own issues
 - Marketing content: Bullhorn's repo and channels
 - Agent personas and skills: each agent's own repo
 - Working rules for agents:
-  [wazootech/workspace](https://github.com/wazootech/workspace/blob/main/AGENTS.md#repository-lanes)
+  [wazootech/workspace](https://github.com/wazootech/workspace/blob/main/AGENTS.md#where-content-goes)
 - Decisions and company knowledge:
   [wazootech/memory](https://github.com/wazootech/memory) (private)
-- This repo: company norms, the roster, and the onboarding path only
+- This repo: company facts and brand, norms, the roster, and the onboarding path
 
 If a change here would need updating more than a few times a year, it belongs in
 the repo it describes.

@@ -20,3 +20,18 @@ jobs:
           bun-version: "1.x"
       - name: Check formatting
         run: bun fmt --no-script --check
+  wiki:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: "1.x"
+      - name: Install the wiki CLI
+        run: bun add --global @wazootech/wiki@0.7.4
+      - name: Check the wiki
+        run: wiki check
+      - name: Check rendered pages
+        run: wiki render --check
