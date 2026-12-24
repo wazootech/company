@@ -5,7 +5,7 @@ can reach them. Each member documents their own agents here, in a folder named
 for their GitHub username, so others can see what already exists before building
 something new.
 
-- [Ethan Davidson (@EthanThatOneKid)](EthanThatOneKid/)
+- [Ethan Davidson (@EthanThatOneKid)](EthanThatOneKid/README.md)
 
 Each member adds their own page.
 

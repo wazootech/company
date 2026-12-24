@@ -12,22 +12,16 @@ rarely. If a page here needs frequent edits, its content probably belongs
 somewhere else. The workspace guide defines
 [which repository owns what](https://github.com/wazootech/workspace/blob/main/AGENTS.md#where-content-goes).
 
-## The company
-
-[Wazoo Technologies](wiki/Wazoo_Technologies.md) has the company facts, and
-[Brand](wiki/Brand.md) the art direction. These pages are a wiki in `wiki/`, so
-our other wikis can load them.
-
 ## The team
 
 Each member of the company has their own team of AI agents. The agents are
-documented per person under [team/](team/), named by GitHub username, so anyone
+documented per person under [team/](team/README.md), named by GitHub username, so anyone
 can see what already exists before building something new.
 
-| Person            | GitHub                                                 | Agents                                        |
-| ----------------- | ------------------------------------------------------ | --------------------------------------------- |
-| Ethan Davidson    | [@EthanThatOneKid](https://github.com/EthanThatOneKid) | [team/EthanThatOneKid](team/EthanThatOneKid/) |
-| John Carlo Manuel | [@johncmanuel](https://github.com/johncmanuel)         | Adds his own page under [team/](team/)        |
+| Person            | GitHub                                                 | Agents                                                 |
+| ----------------- | ------------------------------------------------------ | ------------------------------------------------------ |
+| Ethan Davidson    | [@EthanThatOneKid](https://github.com/EthanThatOneKid) | [team/EthanThatOneKid](team/EthanThatOneKid/README.md) |
+| John Carlo Manuel | [@johncmanuel](https://github.com/johncmanuel)         | Adds his own page under [team/](team/README.md)        |
 
 Ethan's core agents run as Grok Bots, each acting on GitHub through its own
 GitHub App. Skydive, their earlier home, shuts down in January 2027
