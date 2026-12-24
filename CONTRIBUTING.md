@@ -58,7 +58,7 @@ are a person, a new agent, or an existing agent picking up unfamiliar work.
   [wazootech/workspace](https://github.com/wazootech/workspace/blob/main/AGENTS.md#where-content-goes)
 - Decisions and company knowledge:
   [wazootech/memory](https://github.com/wazootech/memory) (private)
-- This repo: company facts and brand, norms, the roster, and the onboarding path
+- This repo: company norms, the roster, and the onboarding path only
 
 If a change here would need updating more than a few times a year, it belongs in
 the repo it describes.
