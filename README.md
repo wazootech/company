@@ -53,7 +53,7 @@ Wazoo's tooling runs on Wazoo before it runs on anyone else. Day to day that
 happens in [wazootech/workspace](https://github.com/wazootech/workspace), whose
 [AGENTS.md](https://github.com/wazootech/workspace/blob/main/AGENTS.md) holds the working rules. The org's brain of record is
 [wazootech/memory](https://github.com/wazootech/memory) (private), served at
-[memory.wazoo.dev](https://memory.wazoo.dev) behind Cloudflare Access.
+[brain.wazoo.dev](https://brain.wazoo.dev) behind Cloudflare Access.
 
 TypeScript is the core language, and our packages publish to
 [npm](https://www.npmjs.com) as `@wazootech/*`. Each repository says how to build and test it.
