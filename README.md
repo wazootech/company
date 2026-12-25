@@ -22,6 +22,7 @@ can see what already exists before building something new.
 | ----------------- | -------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ |
 | Ethan Davidson    | Founder. Leads marketing and outreach. | [@EthanThatOneKid](https://github.com/EthanThatOneKid) | [team/EthanThatOneKid](team/EthanThatOneKid/README.md) |
 | John Carlo Manuel | Lead engineer. Leads engineering.      | [@johncmanuel](https://github.com/johncmanuel)         | [team/johncmanuel](team/johncmanuel/README.md)         |
+| Jeff Kazzee       | Developer relations engineer.          | [@Jeff-Kazzee](https://github.com/Jeff-Kazzee)         | Not listed yet                                         |
 
 Ethan's core agents run as Grok Bots, each acting on GitHub through its own
 GitHub App. Skydive, their earlier home, shuts down in January 2027
