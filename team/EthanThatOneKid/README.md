@@ -1,7 +1,9 @@
 # Ethan Davidson (@EthanThatOneKid)
 
-Founder and the human in the loop. Approves production deploys, purchases and
-outbound messages. Owns provider keys in Infisical.
+Technical founder. Leads marketing and outreach. Approves purchases and outbound
+messages, and owns provider keys in Infisical. Production deploys don't need
+Ethan's approval: see the
+[merge rule](https://github.com/wazootech/workspace/blob/main/AGENTS.md#merging-and-escalation).
 
 Ethan's agents run as Grok Bots. Only Ethan can reach them.
 

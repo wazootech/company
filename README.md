@@ -18,10 +18,11 @@ Each member of the company has their own team of AI agents. The agents are
 documented per person under [team/](team/README.md), named by GitHub username, so anyone
 can see what already exists before building something new.
 
-| Person            | GitHub                                                 | Agents                                                 |
-| ----------------- | ------------------------------------------------------ | ------------------------------------------------------ |
-| Ethan Davidson    | [@EthanThatOneKid](https://github.com/EthanThatOneKid) | [team/EthanThatOneKid](team/EthanThatOneKid/README.md) |
-| John Carlo Manuel | [@johncmanuel](https://github.com/johncmanuel)         | [team/johncmanuel](team/johncmanuel/README.md)         |
+| Person            | Role                                   | GitHub                                                 | Agents                                                 |
+| ----------------- | -------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------ |
+| Ethan Davidson    | Founder. Leads marketing and outreach. | [@EthanThatOneKid](https://github.com/EthanThatOneKid) | [team/EthanThatOneKid](team/EthanThatOneKid/README.md) |
+| John Carlo Manuel | Lead engineer. Leads engineering.      | [@johncmanuel](https://github.com/johncmanuel)         | [team/johncmanuel](team/johncmanuel/README.md)         |
+| Jeff Kazzee       | Developer relations engineer.          | [@Jeff-Kazzee](https://github.com/Jeff-Kazzee)         | Not listed yet                                         |
 
 Ethan's core agents run as Grok Bots, each acting on GitHub through its own
 GitHub App. Skydive, their earlier home, shuts down in January 2027
@@ -51,9 +52,9 @@ bot's lane gets pointed back; this handbook is the tiebreaker.
 
 Wazoo's tooling runs on Wazoo before it runs on anyone else. Day to day that
 happens in [wazootech/workspace](https://github.com/wazootech/workspace), whose
-[AGENTS.md](https://github.com/wazootech/workspace/blob/main/AGENTS.md) holds the working rules. The org's brain of record is
-[wazootech/memory](https://github.com/wazootech/memory) (private), served at
-[brain.wazoo.dev](https://brain.wazoo.dev) behind Cloudflare Access.
+[AGENTS.md](https://github.com/wazootech/workspace/blob/main/AGENTS.md) holds the working rules. The company
+wiki is at [brain.wazoo.dev](https://brain.wazoo.dev), for the team only. It
+includes this handbook.
 
 TypeScript is the core language, and our packages publish to
 [npm](https://www.npmjs.com) as `@wazootech/*`. Each repository says how to build and test it.
