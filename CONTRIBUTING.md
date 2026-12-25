@@ -52,12 +52,12 @@ are a person, a new agent, or an existing agent picking up unfamiliar work.
 - The map of the platform:
   [wazootech/wazootech](https://github.com/wazootech/wazootech)
 - Work tracking: the org's projects and the repos' own issues
-- Marketing content: Bullhorn's repo and channels
+- Marketing content: [wazootech/gtm](https://github.com/wazootech/gtm) (private)
 - Agent personas and skills: each agent's own repo
 - Working rules for agents:
   [wazootech/workspace](https://github.com/wazootech/workspace/blob/main/AGENTS.md#where-content-goes)
 - Decisions and company knowledge:
-  [wazootech/memory](https://github.com/wazootech/memory) (private)
+  [wazootech/ops](https://github.com/wazootech/ops) (private)
 - This repo: company norms, the roster, and the onboarding path only
 
 If a change here would need updating more than a few times a year, it belongs in

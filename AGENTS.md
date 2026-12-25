@@ -7,7 +7,7 @@ the contributing path. Slow-changing content by design. This repository is
 public.
 
 Tooling, environments and deploy detail do not belong here. Working rules live
-in `wazootech/workspace` and decisions in `wazootech/memory`; link to them
+in `wazootech/workspace` and decisions in `wazootech/ops`; link to them
 instead of restating them. See
 [where content goes](https://github.com/wazootech/workspace/blob/main/AGENTS.md#where-content-goes).
 
