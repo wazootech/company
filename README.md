@@ -33,17 +33,14 @@ you are not sure which of Ethan's agents fits, route it to Hero.
 
 ## Discord agents
 
-A second family of agents lives in the Wazoo Discord, built as agent houses.
-Each has its own repository with its persona and rules:
+A second family of agents lives in the Wazoo Discord. Their personas and rules
+are in one repository, [bots](https://github.com/wazootech/bots) (private), and
+they run on [Computer](https://github.com/wazootech/computer), our open source
+runtime for team bots:
 
-- [Data](https://github.com/wazootech/data), the developer-support agent
-  (private)
-- Computer, the team's general assistant. Its configuration is moving to
-  [bots](https://github.com/wazootech/bots) (private), and it will run on
-  [Computer](https://github.com/wazootech/computer), our open source runtime
-  for team bots
-- [Dude](https://github.com/wazootech/dude), comic relief for the admin team
-  (private)
+- Computer, the team's general assistant
+- Data, the developer-support agent
+- Dude, comic relief for the admin team
 
 Discord bots post in their own lanes. A bot that starts drifting into another
 bot's lane gets pointed back; this handbook is the tiebreaker.
