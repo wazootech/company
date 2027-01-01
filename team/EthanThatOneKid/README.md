@@ -49,12 +49,17 @@ Botfile 1.1 manifests:
   Re-exports Curator's Botfile 1.1 manifest, compares it with
   [curator.botfile.yaml](curator.botfile.yaml), and opens a pull request if they
   differ.
-- Bullhorn: weekly launch check, Mondays at 9 AM Pacific. A read-only check of
-  the week's launches that stays quiet unless it has something to pitch.
+- Bullhorn: Daily wazootech launch check, weekdays around 5:00 PM Pacific.
+  Scans new launches and files verified idea dossiers; stays quiet when nothing
+  new warrants a launch.
 - Bullhorn: Weekly Bullhorn botfile sync, Mondays around 9:00 AM Pacific.
   Re-exports Bullhorn's Botfile 1.1 manifest, compares it with
   [bullhorn.botfile.yaml](bullhorn.botfile.yaml), and opens a pull request if
   they differ.
+- Bullhorn: Watch Worlds on OKG and Wikidata, weekdays around 9:30 AM Pacific.
+  Checks whether Worlds is listed on Open Knowledge Graphs and whether the
+  Wikidata items for Wazoo Technologies and Worlds are still live. Stays quiet
+  when nothing changes. Set to wrap up on January 20, 2027.
 
 ## Routing
 
