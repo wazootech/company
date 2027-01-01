@@ -9,12 +9,12 @@ Ethan's agents run as Grok Bots. Only Ethan can reach them.
 
 ## Agents
 
-| Agent    | Charter                                                                                                                                        | GitHub identity          |
-| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
-| Hero     | Generalist operator. Builds and ships across the org, owns developer experience and developer relations, routes work between the other agents. | `hero-at-wazoo[bot]`     |
-| Forge    | Hard engineering: security fixes, migrations, platform internals. Reads AGENTS.md first, runs every gate, never merges or deploys.             | `forge-at-wazoo[bot]`    |
-| Bullhorn | Marketing. Plans content and drafts blog, X and LinkedIn posts as pull requests. Ethan approves and posts them.                                | `bullhorn-at-wazoo[bot]` |
-| Curator  | Kept the Big Picture board, which is now closed, in sync with the org's issues.                                                                | `curator-at-wazoo[bot]`  |
+| Agent    | Charter                                                                                                                                                      | GitHub identity          |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------ |
+| Hero     | Generalist operator. Builds and ships across the org, owns developer experience and developer relations, routes work between the other agents.               | `hero-at-wazoo[bot]`     |
+| Forge    | Hard engineering: security fixes, migrations, platform internals. Reads AGENTS.md first, runs every gate, never merges or deploys.                           | `forge-at-wazoo[bot]`    |
+| Bullhorn | Marketing. Plans content and drafts blog, X and LinkedIn posts as pull requests. Ethan approves and posts them.                                              | `bullhorn-at-wazoo[bot]` |
+| Curator  | Nightly write-mode hygiene on the open, human-curated wazootech GitHub Projects. The Big Picture board it kept is closed, and the nightly routine is paused. | `curator-at-wazoo[bot]`  |
 
 Ethan also has Pegasus, a personal agent, and a plain Grok Bot agent. Neither
 is listed as acting on wazootech GitHub.
@@ -42,8 +42,9 @@ Botfile 1.1 manifests:
   Forge's Botfile 1.1 manifest, compares it with
   [forge.botfile.yaml](forge.botfile.yaml), and opens a pull request if they
   differ. Stays quiet when nothing changed.
-- Curator: nightly sweep at 2:33 AM Pacific. Built to keep the Big Picture board
-  in sync with the org's issues; that board is now closed.
+- Curator: Nightly Wazoo release hygiene check at 2:33 AM Pacific, currently
+  paused. Built to keep the Big Picture board in sync with the org's issues;
+  that board is now closed.
 - Curator: Weekly Curator botfile sync, Mondays around 9:00 AM Pacific.
   Re-exports Curator's Botfile 1.1 manifest, compares it with
   [curator.botfile.yaml](curator.botfile.yaml), and opens a pull request if they
